@@ -15,6 +15,8 @@ Le projet s'appelle désormais Smart PLU. Il vise à extraire des règlements de
 
 Une présentation globale de Smart PLU est [ici](https://github.com/SmartPLU/root/blob/PoCSmartPLU/Pr%C3%A9sentation%20PoC%20SmartPLU.pdf)
 
+Ce [schéma](https://github.com/SmartPLU/root/blob/PoCSmartPLU/GPU%20et%20SmartPLU.pdf) montre le contexte dans lequel s'inscrit le projet. Même si la visualisation est indispensable, à la fois sur le plan pédagogique et sur celui de la curation, nous ne pensons pas que la partie "règles spatiales" soit majeure pour nous : il y a déjà  sur [cette partie](https://github.com/SmartPLU/root/blob/PoCSmartPLU/Aujourdhui-Demain_IA-PLU.pdf), et nous ne voulons pas les concurrencer, surtout lorsqu'ils sont portés par des acteurs privés.
+
 L'automne a été l'occasion de boucler le premier tour de table des partenaires:
 - NUMEN Digital va nous apporter son savoir-faire en machine learning, avec l'appui de Toolz, société lauréate de #HackUrba pour son savoir-faire en visualisation 3D.
 - L'INRIA, avec Alexandre Chamfort, nous apportera un appui scientifique sur le Machine Learning,
