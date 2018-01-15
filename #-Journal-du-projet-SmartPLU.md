@@ -1,28 +1,30 @@
-# Début 2017 : #HackUrba
+## Début 2017 : #HackUrba
 En janvier et février 2017, le commissariat général au développement durable - CGDD et sa direction de la recherche et de l'innovation (DRI) (ministère en charge de l'environnement) et la Direction de l'habitat, de l'urbanisme et du paysage - DHUP ont organisé un hackathon, #HackUrba. L'objectif était de développer un nuage de services numériques en aval du Géoportail de l'urbanisme, une des briques de l'Etat plateforme.
 
 Un des résultats a été de montrer que le point le plus bloquant était l'absence de modélisation des règles d'urbanisme. Celles-ci sont décrites par des textes dans les règlements des plans locaux d'urbanisme (PLU), publiés en PDF.
 
-# Mars-Juillet : et si, l'intelligence artificielle...?
+## Mars-Juillet : et si, l'intelligence artificielle...?
 Très vite, à partir d'une étincelle fournie par un des participants à #HackUrba (Jean-Michel Batto, d'Eiffage), la DRI et la DHUP ont construit le projet d'utiliser des techniques d'intelligence artificielle pour extraire les règles des PDF. En juillet, après l'échec de plusieurs projets de financement par des instances supérieures, sans doute en raison du risque inhérent à l'emploi de techniques mal maîtrisées au sein de l'Etat, la DRi et la DHUP ont décidé de financer eux-mêmes l'action. 
 
 Le 20 juin, nous organisions une réunion pour présenter l'état de l'art à nos décideurs. Nous avions choisi de faire intervenir deux chercheurs, Michalis Vazirgiannis, co-responsable du cycle Big Data de l'Ecole polytechnique, et Alexandre Gramfort, INRIA, et des représentants de deux sociétés, Jean-Michel Batto, déjà cité, et NUMEN Digital, par la voie d'articles.
 
 Selon nous, cette prise de risque est justifiée par les gains gigantesques qu'un succès même partiel apporterait à à la meilleure connaissance par les élus de leur projet de ville par la visualisation des conséquences du projet de PLU en cours, mais aussi la simplification des procédures ou, au hasard, la cohérence des procédures sur un même territoire et [tant d'autres choses](https://github.com/SmartPLU/root/blob/PoCSmartPLU/Besoins-probl%C3%A8mes-solution.pdf).
 
-# fin 2017 : bouclage du projet
+## fin 2017 : bouclage du projet
 Le projet s'appelle désormais Smart PLU. Il vise à extraire des règlements des PLU, disponibles en PDF sur le géoportail de l'urbanisme, les règles portant sur les formes des bâtiments afin de les modéliser en trois dimensions à la parcelle. Le premier objectif est de d'aider à la visualisation des règles d'urbanisme par les élus en cours d'élaboration de leur PLU.
 
 Une présentation globale de Smart PLU est [ici](https://github.com/SmartPLU/root/blob/PoCSmartPLU/Pr%C3%A9sentation%20PoC%20SmartPLU.pdf)
 
-Ce [schéma](https://github.com/SmartPLU/root/blob/PoCSmartPLU/GPU%20et%20SmartPLU.pdf) montre le contexte dans lequel s'inscrit le projet. Même si la visualisation est indispensable, à la fois sur le plan pédagogique et sur celui de la curation, nous ne pensons pas que la partie "règles spatiales" soit majeure pour nous : il y a déjà  sur [cette partie](https://github.com/SmartPLU/root/blob/PoCSmartPLU/Aujourdhui-Demain_IA-PLU.pdf), et nous ne voulons pas les concurrencer, surtout lorsqu'ils sont portés par des acteurs privés.
+Ce [schéma](https://github.com/SmartPLU/root/blob/PoCSmartPLU/GPU%20et%20SmartPLU.pdf) montre le contexte dans lequel s'inscrit le projet. Même si la visualisation est indispensable, à la fois sur le plan pédagogique et sur celui de la curation, nous ne pensons pas que la partie "règles spatiales" soit majeure pour nous : il y a déjà  sur [cette partie](https://github.com/SmartPLU/root/blob/PoCSmartPLU/Aujourdhui-Demain_IA-PLU.pdf) de nombreuses activités, et nous ne voulons pas les concurrencer, surtout lorsqu'ils sont portés par des acteurs privés.
 
 L'automne a été l'occasion de boucler le premier tour de table des partenaires:
 - NUMEN Digital va nous apporter son savoir-faire en machine learning, avec l'appui de Toolz, société lauréate de #HackUrba pour son savoir-faire en visualisation 3D.
 - L'INRIA, avec Alexandre Chamfort, nous apportera un appui scientifique sur le Machine Learning,
 - Le CEREMA/DecTv, avec Richard Mitanchey, nous apportera un appui en création d'ontologies à partir des PLU ciblés.
 
-#Début 2018 : on y va!
-
+## Début 2018 : on y va!
+### Les ontologies ou concepts métiers
+A partir d'Urbamet, thésaurus métier des années 90, le CEREMA a créé fichiers owl et rdf.
+Notre analyse sémantique et syntaxique du PLU de Lorient a produit un lexique, à son tour traduit en 
 
 
