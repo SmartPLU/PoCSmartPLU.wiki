@@ -10,6 +10,12 @@ Le 20 juin, nous organisions une réunion pour présenter l'état de l'art à no
 
 Selon nous, cette prise de risque est justifiée par les gains gigantesques qu'un succès même partiel apporterait à à la meilleure connaissance par les élus de leur projet de ville par la visualisation des conséquences du projet de PLU en cours, mais aussi la simplification des procédures ou, au hasard, la cohérence des procédures sur un même territoire et [tant d'autres choses](https://github.com/SmartPLU/root/blob/PoCSmartPLU/Besoins-probl%C3%A8mes-solution.pdf).
 
+## Octobre : choix des premiers PLU de test
+Les trois PLU de test seront ceux des villes de Lorient, d'Avion et d'Auzeville-Tolosane. Ils ont été choisi en raison de la taille et de la typologie de la commune.
+Deux des postulats du projet qui nous donnent confiance dans sa capacité à traiter au moins une partie du problème sont: 
+- il n'y a somme toute qu'un nombre limité de bureaux d'étude produisant des PLU en France. Il est estimé qu'une grande partie des PLU a ainsi une sémantique et une syntaxe commune. Cela facilite d'autant leur traitement.
+- les règlements utilisent un méta-langage, c'est-à-dire un jargon. C'est donc un sous-ensemble assez réduit par rapport à la langue française, avec un volume réduit de termes dotés d'une signification précise.
+
 ## fin 2017 : bouclage du projet
 Le projet s'appelle désormais Smart PLU. Il vise à extraire des zones U des règlements des PLU, disponibles en PDF sur le géoportail de l'urbanisme, les règles portant sur les formes des bâtiments afin de les modéliser en trois dimensions à la parcelle. Deux ou trois servitudes seront également traitées. Le premier objectif-cible du projet  est d'aider à la visualisation des règles d'urbanisme par les élus en cours d'élaboration de leur PLU.
 
