@@ -11,7 +11,7 @@ Le 20 juin, nous organisions une réunion pour présenter l'état de l'art à no
 Selon nous, cette prise de risque est justifiée par les gains gigantesques qu'un succès même partiel apporterait à à la meilleure connaissance par les élus de leur projet de ville par la visualisation des conséquences du projet de PLU en cours, mais aussi la simplification des procédures ou, au hasard, la cohérence des procédures sur un même territoire et [tant d'autres choses](https://github.com/SmartPLU/root/blob/PoCSmartPLU/Besoins-probl%C3%A8mes-solution.pdf).
 
 ## fin 2017 : bouclage du projet
-Le projet s'appelle désormais Smart PLU. Il vise à extraire des règlements des PLU, disponibles en PDF sur le géoportail de l'urbanisme, les règles portant sur les formes des bâtiments afin de les modéliser en trois dimensions à la parcelle. Le premier objectif est de d'aider à la visualisation des règles d'urbanisme par les élus en cours d'élaboration de leur PLU.
+Le projet s'appelle désormais Smart PLU. Il vise à extraire des zones U des règlements des PLU, disponibles en PDF sur le géoportail de l'urbanisme, les règles portant sur les formes des bâtiments afin de les modéliser en trois dimensions à la parcelle. Deux ou trois servitudes seront également traitées. Le premier objectif-cible du projet  est d'aider à la visualisation des règles d'urbanisme par les élus en cours d'élaboration de leur PLU.
 
 Une présentation globale de Smart PLU est [ici](https://github.com/SmartPLU/root/blob/PoCSmartPLU/Pr%C3%A9sentation%20PoC%20SmartPLU.pdf)
 
@@ -22,9 +22,16 @@ L'automne a été l'occasion de boucler le premier tour de table des partenaires
 - L'INRIA, avec Alexandre Chamfort, nous apportera un appui scientifique sur le Machine Learning,
 - Le CEREMA/DecTv, avec Richard Mitanchey, nous apportera un appui en création d'ontologies à partir des PLU ciblés.
 
+La durée du projet est de six mois. Son budget est de 180 000€, hors frais de personnel du ministère. Ses résultats seront évalués avant de lancer son extension aux autres zones du PLU, aux servitudes d'utilité publique et son industrialisation.
+Dit autrement, nous avons l'ambition de produire une première base d'apprentissage permettant de lancer le processus de machine learning.
+
 ## Début 2018 : on y va!
-### Les ontologies ou concepts métiers
-A partir d'Urbamet, thésaurus métier des années 90, le CEREMA a créé fichiers owl et rdf.
-Notre analyse sémantique et syntaxique du PLU de Lorient a produit un lexique, à son tour traduit en 
+### Les [ontologies](https://github.com/SmartPLU/Ontologies) ou concepts métiers (voir ce répertoire)
+**Au 12/01 :** Pour les néophytes (comme le rédacteur de ces lignes), ce [document](https://github.com/SmartPLU/Ontologies/blob/master/CR%20R.Mitanchey-LBT_090118_v2.odt) .odt et [celui-ci](https://github.com/SmartPLU/Ontologies/blob/master/SurOntologies.odt) visent à donner quelques principes (connaissance de modélisation UML souhaitable, quand même).
+
+A partir d'Urbamet, thésaurus métier des années 90, le CEREMA a créé fichiers [code.rtf](https://github.com/SmartPLU/Ontologies/blob/master/codes.rdf) et [plu.rdf](https://github.com/SmartPLU/Ontologies/blob/master/plu.rdf).
+Notre [analyse sémantique](https://github.com/SmartPLU/Ontologies/blob/master/56121_reglement_20170209_Lorient_LBT_all%C3%A9g%C3%A9.pdf) et syntaxique du PLU de Lorient a produit un [lexique](https://github.com/SmartPLU/Ontologies/blob/master/Lexique_Lorient_090118.ods)(fichier .ods), à son tour traduit en [SmartPLU.owl](https://github.com/SmartPLU/Ontologies/blob/master/smartplu.owl).
+Les deux autres PLU retenus pour la preuve de concept, [Avion](https://github.com/SmartPLU/Ontologies/blob/master/62065_reglement_20161013_Avion_LBT.pdf) et [Auzeville](https://github.com/SmartPLU/Ontologies/blob/master/Auzeville-PPRN_reglement_approuve.pdf) sont en cours d'analyse.
+Fin janvier, un groupe d'experts, praticiens des PLU, nous aidera à affiner ces concepts métiers pour produire le premier élément d'une base d'apprentissage.
 
 
