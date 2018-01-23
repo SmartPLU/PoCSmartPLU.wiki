@@ -36,8 +36,11 @@ Dit autrement, nous avons l'ambition de produire une première base d'apprentiss
 **Au 12/01 :** Pour les néophytes (comme le rédacteur de ces lignes), ce [document](https://github.com/SmartPLU/Ontologies/blob/master/CR%20R.Mitanchey-LBT_090118_v2.odt) .odt et [celui-ci](https://github.com/SmartPLU/Ontologies/blob/master/SurOntologies.odt) visent à donner quelques principes (connaissance de modélisation UML souhaitable, quand même).
 
 A partir d'Urbamet, thésaurus métier des années 90, le CEREMA a créé les fichiers [code.rtf](https://github.com/SmartPLU/Ontologies/blob/master/codes.rdf) et [plu.rdf](https://github.com/SmartPLU/Ontologies/blob/master/plu.rdf).
-Notre [analyse sémantique](https://github.com/SmartPLU/Ontologies/blob/master/56121_reglement_20170209_Lorient_LBT_all%C3%A9g%C3%A9.pdf) et syntaxique du PLU de Lorient a produit un [lexique](https://github.com/SmartPLU/Ontologies/blob/master/Lexique_v0.3.xlsx)(fichier .ods) sous forme de tableur, également disponible au format .owl [SmartPLU.owl](https://github.com/SmartPLU/Ontologies/blob/master/smartplu.owl). Ce format spécialisé est lisible avec le logiciel gratuit "[Protégé](https://protege.stanford.edu/)" de l'université de Stanford.
+Notre [analyse sémantique](https://github.com/SmartPLU/Ontologies/blob/master/56121_reglement_20170209_Lorient_LBT_all%C3%A9g%C3%A9.pdf) et syntaxique du PLU de Lorient a produit un [lexique](https://github.com/SmartPLU/Ontologies/blob/master/Lexique_v0.3.xlsx)(fichier .ods) sous forme de tableur, format manipulable par chacun.
+Pour ceux qui le souhaitent, il est également disponible au format .owl [SmartPLU.owl](https://github.com/SmartPLU/Ontologies/blob/master/smartplu.owl). Ce format spécialisé, comme le .rdf, est lisible avec le logiciel gratuit "[Protégé](https://protege.stanford.edu/)" de l'université de Stanford. Il restitue mieux et graphiquement les relations entre les termes métiers.
+
 Les deux autres PLU retenus pour la preuve de concept, [Avion](https://github.com/SmartPLU/Ontologies/blob/master/62065_reglement_20161013_Avion_LBT.pdf) et [Auzeville](https://github.com/SmartPLU/Ontologies/blob/master/Auzeville-PPRN_reglement_approuve.pdf) sont en cours d'analyse.
+
 Fin janvier, un groupe d'experts, praticiens des PLU, nous aidera à affiner ces concepts métiers pour produire le premier élément d'une base d'apprentissage.
 
 
