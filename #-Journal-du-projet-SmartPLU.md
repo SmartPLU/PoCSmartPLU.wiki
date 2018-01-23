@@ -21,7 +21,7 @@ Le projet s'appelle désormais Smart PLU. Il vise à extraire des zones U des r�
 
 Une présentation globale de Smart PLU est [ici](https://github.com/SmartPLU/root/blob/PoCSmartPLU/Pr%C3%A9sentation%20PoC%20SmartPLU.pdf)
 
-Ce [schéma](https://github.com/SmartPLU/root/blob/PoCSmartPLU/GPU%20et%20SmartPLU.pdf) montre le contexte dans lequel s'inscrit le projet. Même si la visualisation est indispensable, à la fois sur le plan pédagogique et sur celui de la curation, nous ne pensons pas que la partie "règles spatiales" soit majeure pour nous : il y a déjà  sur [cette partie](https://github.com/SmartPLU/root/blob/PoCSmartPLU/Aujourdhui-Demain_IA-PLU.pdf) de nombreuses activités, et nous ne voulons pas les concurrencer, surtout lorsqu'ils sont portés par des acteurs privés.
+Ce [schéma](https://github.com/SmartPLU/root/blob/PoCSmartPLU/GPU%20et%20SmartPLU.pdf) montre le contexte dans lequel s'inscrit le projet. Même si la visualisation est indispensable, à la fois sur le plan pédagogique et sur celui de la curation, nous ne pensons pas que la partie "règles spatiales" soit majeure pour nous : il y a déjà  sur [cette partie](https://github.com/SmartPLU/root/blob/PoCSmartPLU/Aujourdhui-Demain_IA-PLU.pdf) de nombreuses activités, et nous ne voulons pas les concurrencer.
 
 L'automne a été l'occasion de boucler le premier tour de table des partenaires:
 - NUMEN Digital va nous apporter son savoir-faire en machine learning, avec l'appui de Toolz, société lauréate de #HackUrba pour son savoir-faire en visualisation 3D.
@@ -35,8 +35,8 @@ Dit autrement, nous avons l'ambition de produire une première base d'apprentiss
 ### Les [ontologies](https://github.com/SmartPLU/Ontologies) ou concepts métiers (voir ce répertoire)
 **Au 12/01 :** Pour les néophytes (comme le rédacteur de ces lignes), ce [document](https://github.com/SmartPLU/Ontologies/blob/master/CR%20R.Mitanchey-LBT_090118_v2.odt) .odt et [celui-ci](https://github.com/SmartPLU/Ontologies/blob/master/SurOntologies.odt) visent à donner quelques principes (connaissance de modélisation UML souhaitable, quand même).
 
-A partir d'Urbamet, thésaurus métier des années 90, le CEREMA a créé fichiers [code.rtf](https://github.com/SmartPLU/Ontologies/blob/master/codes.rdf) et [plu.rdf](https://github.com/SmartPLU/Ontologies/blob/master/plu.rdf).
-Notre [analyse sémantique](https://github.com/SmartPLU/Ontologies/blob/master/56121_reglement_20170209_Lorient_LBT_all%C3%A9g%C3%A9.pdf) et syntaxique du PLU de Lorient a produit un [lexique](https://github.com/SmartPLU/Ontologies/blob/master/Lexique_Lorient_090118.ods)(fichier .ods), à son tour traduit en [SmartPLU.owl](https://github.com/SmartPLU/Ontologies/blob/master/smartplu.owl).
+A partir d'Urbamet, thésaurus métier des années 90, le CEREMA a créé les fichiers [code.rtf](https://github.com/SmartPLU/Ontologies/blob/master/codes.rdf) et [plu.rdf](https://github.com/SmartPLU/Ontologies/blob/master/plu.rdf).
+Notre [analyse sémantique](https://github.com/SmartPLU/Ontologies/blob/master/56121_reglement_20170209_Lorient_LBT_all%C3%A9g%C3%A9.pdf) et syntaxique du PLU de Lorient a produit un [lexique](https://github.com/SmartPLU/Ontologies/blob/master/Lexique_v0.3.xlsx)(fichier .ods) sous forme de tableur, également disponible au format .owl [SmartPLU.owl](https://github.com/SmartPLU/Ontologies/blob/master/smartplu.owl). Ce format spécialisé est lisible avec le logiciel gratuit "[Protégé](https://protege.stanford.edu/)" de l'université de Stanford.
 Les deux autres PLU retenus pour la preuve de concept, [Avion](https://github.com/SmartPLU/Ontologies/blob/master/62065_reglement_20161013_Avion_LBT.pdf) et [Auzeville](https://github.com/SmartPLU/Ontologies/blob/master/Auzeville-PPRN_reglement_approuve.pdf) sont en cours d'analyse.
 Fin janvier, un groupe d'experts, praticiens des PLU, nous aidera à affiner ces concepts métiers pour produire le premier élément d'une base d'apprentissage.
 
