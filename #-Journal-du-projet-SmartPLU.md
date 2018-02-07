@@ -43,4 +43,6 @@ Les deux autres PLU retenus pour la preuve de concept, [Avion](https://github.co
 
 Début février, un groupe d'experts, praticiens des PLU, nous aidera à affiner ces concepts métiers pour produire le premier élément d'une base d'apprentissage.
 
+Pour les aider à s'approprier le projet, nous avons produit une présentation expliquant [pas-à-pas](https://github.com/SmartPLU/root/blob/PoCSmartPLU/SmartPLU_ConstruireLesConceptsM%C3%A9tiers_Pas%C3%A0Pas_v2.odp) (fichier .odp) la méthode suivie à son lancement.
+
 
