@@ -19,7 +19,7 @@ Deux des postulats du projet qui nous donnent confiance dans sa capacité à tra
 ## fin 2017 : bouclage du projet
 Le projet s'appelle désormais Smart PLU. Il vise à extraire des zones U des règlements des PLU, disponibles en PDF sur le géoportail de l'urbanisme, les règles portant sur les formes des bâtiments afin de les modéliser en trois dimensions à la parcelle. Deux ou trois servitudes seront également traitées. Le premier objectif-cible du projet  est d'aider à la visualisation des règles d'urbanisme par les élus en cours d'élaboration de leur PLU.
 
-Une présentation globale de Smart PLU est [ici](https://github.com/SmartPLU/root/blob/PoCSmartPLU/Pr%C3%A9sentation%20PoC%20SmartPLU.pdf)
+Une présentation globale de Smart PLU est [ici](https://github.com/SmartPLU/root/blob/PoCSmartPLU/Pre%CC%81sentation%20SmartPLU.pdf)
 
 Ce [schéma](https://github.com/SmartPLU/root/blob/PoCSmartPLU/GPU%20et%20SmartPLU.pdf) montre le contexte dans lequel s'inscrit le projet. Même si la visualisation est indispensable, à la fois sur le plan pédagogique et sur celui de la curation, nous ne pensons pas que la partie "règles spatiales" soit majeure pour nous : il y a déjà  sur [cette partie](https://github.com/SmartPLU/root/blob/PoCSmartPLU/Aujourdhui-Demain_IA-PLU.pdf) de nombreuses activités, et nous ne voulons pas les concurrencer.
 
