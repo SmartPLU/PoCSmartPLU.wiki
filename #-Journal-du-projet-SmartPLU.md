@@ -50,3 +50,5 @@ Notre Partenaire NUMEN Digital nous a proposé une nouvelle approche à partir d
 Cette approche a été validée vendredi dernier.
 
 Nous pensons désormais pouvoir livrer en fin de projet à peu près le tiers des PLU français avec des étiquettes codant les prescriptions d'urbanisme. Elles seront sans doute moins détaillées que ce que nous pensions jusqu'à présent mais, en revanche, nous espérons qu'elles seront directement visualisables à la parcelle par un connecteur avec le projet SimPLU de l'IGN (thèse de Mickaël Brasebin).
+
+L'apport des experts urbanistes et en droit des sols des DDT de Haute-Savoie et des Côtes-d'Armor sera crucial pour la bonne qualification des livrables. Nous sommes ouverts à la participation d'autres praticiens, notammentdu côté des collectivités territoriales.
