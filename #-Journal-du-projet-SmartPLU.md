@@ -46,11 +46,12 @@ Début février, un groupe d'experts, praticiens des PLU, nous aidera à affiner
 Pour les aider à s'approprier le projet, nous avons produit une présentation expliquant [pas-à-pas](https://github.com/SmartPLU/root/blob/PoCSmartPLU/SmartPLU_ConstruireLesConceptsM%C3%A9tiers_Pas%C3%A0Pas_v2.odp) (fichier .odp) la méthode suivie à son lancement.
 
 **Au 20/02 :**
-Notre Partenaire NUMEN Digital nous a proposé une nouvelle approche à partir des 2200 PLU du Géoportail de l'urbanisme. Ils seront prochainement enrichis d'environ 1200 PLU disponibles sur l'internet.
-Cette approche a été validée vendredi dernier.
+Notre Partenaire NUMEN Digital nous a proposé une nouvelle approche à partir des 2200 PLU du Géoportail de l'urbanisme. Cette approche a été validée vendredi dernier.
 
 Nous pensons désormais pouvoir livrer en fin de projet à peu près le tiers des PLU français avec des étiquettes codant les prescriptions d'urbanisme. Elles seront sans doute moins détaillées que ce que nous pensions jusqu'à présent mais, en revanche, nous espérons qu'elles seront directement visualisables à la parcelle par un connecteur avec le projet SimPLU de l'IGN (thèse de Mickaël Brasebin).
 
 L'apport des experts urbanistes et en droit des sols des DDT de Haute-Savoie et des Côtes-d'Armor sera crucial pour la bonne qualification des livrables. Nous sommes ouverts à la participation d'autres praticiens, notamment du côté des collectivités territoriales.
 
 Pour en savoir plus, nous avons mis en ligne une vidéo explicative : https://youtu.be/QDGJYcV8ng4 
+
+#**Au 8/03** Réunion à l'IAU-IdF avec NUMEN Digital et l'IGN pour présenter SmartPLU. Très belle réaction de l'IAU-IdF qui accepte partager ses données ayant été traitées dans SimPLU avec nous. L'enjeu pour nous est de mieux qualifier ainsi nos traitements à partir de règlements traités par des humains compétents pour sécuriser l'exploitation en aval par SimPLU (vous suivez ;-)?)
