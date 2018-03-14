@@ -45,7 +45,7 @@ Début février, un groupe d'experts, praticiens des PLU, nous aidera à affiner
 
 Pour les aider à s'approprier le projet, nous avons produit une présentation expliquant [pas-à-pas](https://github.com/SmartPLU/root/blob/PoCSmartPLU/SmartPLU_ConstruireLesConceptsM%C3%A9tiers_Pas%C3%A0Pas_v2.odp) (fichier .odp) la méthode suivie à son lancement.
 
-**Au 20/02 :**
+## Au 20/02 : une nouvelle approche
 Notre Partenaire NUMEN Digital nous a proposé une nouvelle approche à partir des 2200 PLU du Géoportail de l'urbanisme. Cette approche a été validée vendredi dernier.
 
 Nous pensons désormais pouvoir livrer en fin de projet à peu près le tiers des PLU français avec des étiquettes codant les prescriptions d'urbanisme. Elles seront sans doute moins détaillées que ce que nous pensions jusqu'à présent mais, en revanche, nous espérons qu'elles seront directement visualisables à la parcelle par un connecteur avec le projet SimPLU de l'IGN (thèse de Mickaël Brasebin).
