@@ -53,5 +53,6 @@ Nous pensons désormais pouvoir livrer en fin de projet à peu près le tiers de
 L'apport des experts urbanistes et en droit des sols des DDT de Haute-Savoie et des Côtes-d'Armor sera crucial pour la bonne qualification des livrables. Nous sommes ouverts à la participation d'autres praticiens, notamment du côté des collectivités territoriales.
 
 Pour en savoir plus, nous avons mis en ligne une vidéo explicative : https://youtu.be/QDGJYcV8ng4 
+ATTENTION : cette vidéo montre le tout premier niveau d'extraction, avant nettoyage et traitements avancés. Elle n'est pas représentative du résultat final du projet, que nous espérons bien meilleur. L'idée est de pouvoir montrer de façon visuelle les différentes étapes des traitements dans le cadre de notre projet.
 
 #**Au 8/03** Réunion à l'IAU-IdF avec NUMEN Digital et l'IGN pour présenter SmartPLU. Très belle réaction de l'IAU-IdF qui accepte partager ses données ayant été traitées dans SimPLU avec nous. L'enjeu pour nous est de mieux qualifier ainsi nos traitements à partir de règlements traités par des humains compétents pour sécuriser l'exploitation en aval par SimPLU (vous suivez ;-)?)
