@@ -57,7 +57,7 @@ ATTENTION : cette vidéo montre le tout premier niveau d'extraction, avant netto
 
 #**Au 8/03** Réunion à l'IAU-IdF avec NUMEN Digital et l'IGN pour présenter SmartPLU. Très belle réaction de l'IAU-IdF qui accepte partager ses données ayant été traitées dans SimPLU avec nous. L'enjeu pour nous est de mieux qualifier ainsi nos traitements à partir de règlements traités par des humains compétents pour sécuriser l'exploitation en aval par SimPLU (vous suivez ;-)?)
 
-#Avril 2018 : on y voit plus clair
+## Avril 2018 : on y voit plus clair
 ** Ontologies ** Mise en ligne d'une nouvelle ontologie dite "SNCR". Elle a été produite à partir d'éléments d'un projet réunissant le ministère de la cohésion sociale, trois établissements publics fonciers (Île-de-France, Hauts-de-France et Poitou-Charentes) et la société Buildrz (voir ce [Git](https://github.com/buildrz/plu-lang)). Elle enrichit considérablement la version précédente.
 
 ** Calendrier ** Nous pensons disposer d'une version nettoyée des mots des règlements fin avril. La partie Machine learning pourrait être disponible fin juin. NUMEN Digital s'est attaché les services de Christopher Kermorvant, de la société Teklia, pour cette partie.
