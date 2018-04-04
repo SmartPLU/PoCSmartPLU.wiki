@@ -59,6 +59,8 @@ ATTENTION : cette vidéo montre le tout premier niveau d'extraction, avant netto
 
 ## Avril 2018 : on y voit plus clair
 ** Ontologies ** Mise en ligne d'une nouvelle ontologie dite "SNCR". Elle a été produite à partir d'éléments d'un projet réunissant le ministère de la cohésion sociale, trois établissements publics fonciers (Île-de-France, Hauts-de-France et Poitou-Charentes) et la société Buildrz (voir ce [Git](https://github.com/buildrz/plu-lang)). Elle enrichit considérablement la version précédente.
+Nous espérons pouvoir séparer ce qui doit - ou peut - être dans un règlement, ce qui n'y figure pas mais mériterait d'être traité (les servitudes...), ce qui y figure sans en relever.
+La lecture et l'évaluation d'un PLU devient un sous-produit possible.
 
 ** Calendrier ** Nous pensons disposer d'une version nettoyée des mots des règlements fin avril. La partie Machine learning pourrait être disponible fin juin. NUMEN Digital s'est attaché les services de Christopher Kermorvant, de la société Teklia, pour cette partie.
 
