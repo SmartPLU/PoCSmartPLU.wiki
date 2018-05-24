@@ -68,4 +68,7 @@ La lecture et l'évaluation d'un PLU devient un sous-produit possible.
 
 ## fin mai 2018
 Nous avons désormais terminé une première phase avec l'étiquettage du XML d'un premier volet de 1896 fichiers XML correspondant à le reprise en XML  après OCRisation des règlements PLUs récupérés sur le Géoportail de l'urbanisme.
-C’est sur cette base de l'équipe de recherche mobilisé par NUMEN Digital a, d’une part, effectuer les analyses de word embedings dont les résultats sont ici. Ce corpus est, d'autre part, la sources pour travailler sur les modèles de machine learning (travail en cours, durée évaluée à deux mois).
+
+C’est sur cette base de l'équipe de recherche mobilisé par NUMEN Digital a, d’une part, effectuer les analyses de word embedings (selon deux programmes, Word2Vec & FastText) dont les résultats sont ici. Ce corpus est, d'autre part, la source pour travailler sur les modèles de machine learning (travail en cours, durée évaluée à deux mois). 
+
+A noter un sous-produit inattendu, proposé par l'équipe de recherche, à savoir un thésaurus des 500 premiers termes. 
