@@ -65,3 +65,7 @@ La lecture et l'évaluation d'un PLU devient un sous-produit possible.
 ** Calendrier ** Nous pensons disposer d'une version nettoyée des mots des règlements fin avril. La partie Machine learning pourrait être disponible fin juin. NUMEN Digital s'est attaché les services de Christopher Kermorvant, de la société Teklia, pour cette partie.
 
 ** Livrables ** Nous espérons aujourd'hui trois livrables : une base structurée des mots des règlements des PLU, interrogeable et filtrable; un xml étiquetté de façon a être consommé par le projet SimPLU de l'IGN (extraction des variables (hauteur, distances) comprise); peut-être un certificat de constructibilité à la parcelle.
+
+## fin mai 2018
+Nous avons désormais terminé une première phase avec l'étiquettage du XML d'un premier volet de 1896 fichiers XML correspondant à le reprise en XML  après OCRisation des règlements PLUs récupérés sur le Géoportail de l'urbanisme.
+C’est sur cette base de l'équipe de recherche mobilisé par NUMEN Digital a, d’une part, effectuer les analyses de word embedings dont les résultats sont ici. Ce corpus est, d'autre part, la sources pour travailler sur les modèles de machine learning (travail en cours, durée évaluée à deux mois).
