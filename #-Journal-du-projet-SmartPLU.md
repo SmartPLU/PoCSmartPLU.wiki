@@ -65,6 +65,7 @@ La lecture et l'évaluation d'un PLU devient un sous-produit possible.
 ** Calendrier ** Nous pensons disposer d'une version nettoyée des mots des règlements fin avril. La partie Machine learning pourrait être disponible fin juin. NUMEN Digital s'est attaché les services de Christopher Kermorvant, de la société Teklia, pour cette partie.
 
 ** Livrables ** Nous espérons aujourd'hui trois livrables : une base structurée des mots des règlements des PLU, interrogeable et filtrable; un xml étiquetté de façon a être consommé par le projet SimPLU de l'IGN (extraction des variables (hauteur, distances) comprise); peut-être un certificat de constructibilité à la parcelle.
+NB : SimPLU est un outil de l'IGN qui permet de calculer le volume optimal constructible pour un bâtiment sur une parcelle sosu forme de "boîte à chaussure" en trois dimensions.
 
 ## fin mai 2018
 Nous avons désormais terminé une première phase avec l'étiquettage du XML d'un premier volet de 1896 fichiers XML correspondant à la reprise en XML  après OCRisation des règlements PLUs récupérés sur le Géoportail de l'urbanisme.
