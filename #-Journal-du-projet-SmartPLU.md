@@ -78,7 +78,7 @@ A noter un sous-produit inattendu, proposé par l'équipe de recherche, à savoi
 J'ai ajouté une [Vidéo de 5'42"](https://youtu.be/uFm-9EU590w) qui explique comment charger les fichiers résultants des analyses de word embedings puis le type d'exploration que l'on peut mener. 
 Il s'agit d'interrogations ponctuelles, les traitements lourds étant à mener avec d'autres outils (en cours chez NUMEN Digital).
 
-### Ajout du 21 août 2018
+### Rapport technique et analyse de proximité lexicale des PLU par région
 Ajout d'une [vidéo de 4'46"](https://youtu.be/PXibYJA482E) qui montre le résultat de l'analyse de proximité lexicale des PLU étudiés dans SmartPLU. Il s'agissait de vérifier l'hypothèse que les articles des PLU étaient rédigés de façon proche.
 La vidéo montre que cette hypothèse est vérifiée, ce qui est un élément positif pour Smart PLU.
 
