@@ -82,7 +82,7 @@ Il s'agit d'interrogations ponctuelles, les traitements lourds étant à mener a
 Ajout d'une [vidéo de 4'46"](https://youtu.be/PXibYJA482E) qui montre le résultat de l'analyse de proximité lexicale des PLU étudiés dans SmartPLU. Il s'agissait de vérifier l'hypothèse que les articles des PLU étaient rédigés de façon proche.
 La vidéo montre que cette hypothèse est vérifiée, ce qui est un élément positif pour Smart PLU.
 
-Par ailleurs, je publie le rapport technique[rapport technique](https://github.com/SmartPLU/root/blob/PoCSmartPLU/Rapport_technique_SmartPLU.pdf) réalisé par NUMEN sur les premières phases de SmartPLU. 
+Par ailleurs, je publie le [rapport technique](https://github.com/SmartPLU/root/blob/PoCSmartPLU/Rapport_technique_SmartPLU.pdf) réalisé par NUMEN sur les premières phases de SmartPLU. 
 Ce rapport montre d'abord la répartition par région puis par département des quelques 2493 PLU collectés sur GeoPortail (en juin).
 Vous verrez qu'Auvergne-Rhône-Alpes était la plus active, et que, pour les départements, c'est la Sarthe qui mène le bal. Je vous laisse découvrir la suite.
 Le rapport décrit brièvement les méthodes utilisées de façon plutôt claire pour un néophyte puis aborde l'analyse des chapitres, par exemple selon la fréquence des articles par zones.
