@@ -90,5 +90,6 @@ Vous verrez qu'Auvergne-Rhône-Alpes était la plus active, et que, pour les dé
 Le rapport décrit brièvement les méthodes utilisées de façon plutôt claire pour un néophyte puis aborde l'analyse des chapitres, par exemple selon la fréquence des articles par zones.
 A noter que, si les logiciels de reconnaissance de caractère sont propriété de NUMEN, ceux de machine learning sont ouverts.
 
-Les nouveautés de septembre 2018
+## Les nouveautés de septembre 2018
+SmartPLU S01E04 sur un premier prototype d'accessibilité à tous les PLU traités et tous leurs articles du point de vue d'un instructeur de permis de construire https://youtu.be/EkFtOosjyBc.
 Vidéo de SmartPLU, S01 E05 sur un prototype de fiche de constructibilité à la parcelle https://youtu.be/EkFtOosjyBc
