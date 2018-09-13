@@ -4,7 +4,9 @@ En janvier et février 2017, le commissariat général au développement durable
 Un des résultats a été de montrer que le point le plus bloquant était l'absence de modélisation des règles d'urbanisme. Celles-ci sont décrites par des textes dans les règlements des plans locaux d'urbanisme (PLU), publiés en PDF.
 
 ## Mars-Juillet : et si, l'intelligence artificielle...?
-Très vite, à partir d'une étincelle fournie par un des participants à #HackUrba (Jean-Michel Batto, d'Eiffage), la DRI et la DHUP ont construit le projet d'utiliser des techniques d'intelligence artificielle pour extraire les règles des PDF. En juillet, après l'échec de plusieurs projets de financement par des instances supérieures, sans doute en raison du risque inhérent à l'emploi de techniques mal maîtrisées au sein de l'Etat, la DRi et la DHUP ont décidé de financer eux-mêmes l'action. 
+Très vite, à partir d'une étincelle fournie par un des participants à #HackUrba (Jean-Michel Batto, d'Eiffage), la DRI et la DHUP ont construit le projet d'utiliser des techniques d'intelligence artificielle pour extraire les règles des PDF. En juillet, après l'échec de plusieurs projets de financement par des instances supérieures, sans doute en raison du risque inhérent à l'emploi de techniques mal maîtrisées au sein de l'Etat, la DRi et la DHUP ont décidé de financer eux-mêmes l'action.
+
+ 
 
 Le 20 juin, nous organisions une réunion pour présenter l'état de l'art à nos décideurs. Nous avions choisi de faire intervenir deux chercheurs, Michalis Vazirgiannis, co-responsable du cycle Big Data de l'Ecole polytechnique, et Alexandre Gramfort, INRIA, et des représentants de deux sociétés, Jean-Michel Batto, déjà cité, et NUMEN Digital, par la voie d'articles.
 
@@ -87,3 +89,6 @@ Ce rapport montre d'abord la répartition par région puis par département des 
 Vous verrez qu'Auvergne-Rhône-Alpes était la plus active, et que, pour les départements, c'est la Sarthe qui mène le bal. Je vous laisse découvrir la suite.
 Le rapport décrit brièvement les méthodes utilisées de façon plutôt claire pour un néophyte puis aborde l'analyse des chapitres, par exemple selon la fréquence des articles par zones.
 A noter que, si les logiciels de reconnaissance de caractère sont propriété de NUMEN, ceux de machine learning sont ouverts.
+
+Les nouveautés de septembre 2018
+Vidéo de SmartPLU, S01 E05 sur un prototype de fiche de constructibilité à la parcelle https://youtu.be/EkFtOosjyBc
