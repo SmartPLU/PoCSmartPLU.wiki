@@ -9,6 +9,8 @@ Livrables : l’[étude technique](https://github.com/SmartPLU/root/blob/PoCSma
 ## 4- l’extraction des valeurs pour calculer un modèle 3D à la parcelle
 Il s'est agit, finalement, d'alimenter un projet de l'[IGN](http://www.ign.fr) [SimPLU](https://github.com/SimPLU3D/simplu3D) sur le modèle de [CartoPLU+](https://github.com/SmartPLU/root/blob/PoCSmartPLU/Guide_CartoPLU%2B_25012017.pdf). Ce projet calcule le plus grand volume constructible à la parcelle. Merci à l'[IAU](https://www.iau-idf.fr/) et à la [DRIEA](http://www.driea.ile-de-france.developpement-durable.gouv.fr/) pour leur aide qui nous a permis d'entraîner notre machine.
 Livrables : la seconde [étude technique](https://github.com/SmartPLU/root/blob/PoCSmartPLU/Rapport_technique_PLU_part2_180927.pdf), du 27/09,  le [fichier .csv](https://github.com/SmartPLU/root/blob/PoCSmartPLU/180913.zip) construit manuellement pour l’entraînement de l’algorithme et la [table](https://github.com/SmartPLU/root/blob/PoCSmartPLU/SmartPLU-data4Simplu.csv) livrée à l’IGN.
+## Élément non prévu au départ : fiche de constructibilité
+Un [prototype](https://github.com/SmartPLU/root/blob/PoCSmartPLU/PLU_FicheConstructibilit%C3%A9_prototype_v1.1.zip) de fiche de constructibilité "à la parcelle" est téléchargeable. Il montre ce qui serait proposable comme service à partir des données extraites du Géoportail de l'urbanisme.
 
 ## Reste à faire :
 La production par l'IGN des volumes constructibles sur quelques villes tests (merci à lui!);
