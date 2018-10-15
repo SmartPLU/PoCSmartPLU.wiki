@@ -95,7 +95,7 @@ SmartPLU S01E04 sur un premier prototype d'accessibilité à tous les PLU trait�
 Vidéo de SmartPLU, S01 E05 sur un prototype de fiche de constructibilité à la parcelle https://youtu.be/EkFtOosjyBc
 
 ## Octobre 2018 : premier bilan
-Les livrables sont réunis [ici](https://github.com/SmartPLU/PoCSmartPLU/wiki).
+Les premiers livrables sont réunis [ici](https://github.com/SmartPLU/PoCSmartPLU/wiki).
 ### Apport de la méthode de machine learning
 Le second rapport décrit la méthode employée et estime la qualité du résultat par rapport à une méthode manuelle.
 Cette apport est parfois marginal mais peut atteindre aussi près de 20 % (passage de 71 % à 90%). Dans aucun des cas, il n'est inférieur.
