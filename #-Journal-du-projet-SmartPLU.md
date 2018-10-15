@@ -93,3 +93,12 @@ A noter que, si les logiciels de reconnaissance de caractère sont propriété d
 ## Les nouveautés de septembre 2018
 SmartPLU S01E04 sur un premier prototype d'accessibilité à tous les PLU traités et tous leurs articles du point de vue d'un instructeur de permis de construire https://youtu.be/EkFtOosjyBc.
 Vidéo de SmartPLU, S01 E05 sur un prototype de fiche de constructibilité à la parcelle https://youtu.be/EkFtOosjyBc
+
+## Octobre 2018 : premier bilan
+Les livrables sont réunis [ici](https://github.com/SmartPLU/PoCSmartPLU/wiki).
+### Apport de la méthode de machine learning
+Le second rapport décrit la méthode employée et estime la qualité du résultat par rapport à une méthode manuelle.
+Cette apport est parfois marginal mais peut atteindre aussi près de 20 % (passage de 71 % à 90%). Dans aucun des cas, il n'est inférieur. Ainsi, il a été montré que, malgré le faible nombre de données en entrée, des modèles par apprentissage automatiques pouvaient être entrainés et permettre d’obtenir des résultats supérieurs à des modèles manuels à base de règles.
+Ce premier résultat de la preuve de concept est donc concluant. En confirmant l’intuition initiale, il ouvre la voie à l’extension à d’autres sujets (ne serait-ce que pour notre ministère : SUP, études d’impacts environnementales...). Le rapport propose des perspectives d’amélioration et de développement.
+
+Il est envisagé de proposer un article à la conférence [ICDAR 2019](http://icdar2019.org/).
