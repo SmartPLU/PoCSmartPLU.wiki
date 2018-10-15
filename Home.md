@@ -9,3 +9,7 @@ Livrables : l’[étude technique](https://github.com/SmartPLU/root/blob/PoCSma
 ## 4- l’extraction des valeurs pour calculer un modèle 3D à la parcelle
 Il s'est agit, finalement, d'alimenter un projet de l'[IGN](http://www.ign.fr) [SimPLU](https://github.com/SimPLU3D/simplu3D) sur le modèle de [CartoPLU+](https://github.com/SmartPLU/root/blob/PoCSmartPLU/Guide_CartoPLU%2B_25012017.pdf). Ce projet calcule le plus grand volume constructible à la parcelle. Merci à l'[IAU](https://www.iau-idf.fr/) et à la [DRIEA](http://www.driea.ile-de-france.developpement-durable.gouv.fr/) pour leur aide qui nous a permis d'entraîner notre machine.
 Livrables : la seconde [étude technique](https://github.com/SmartPLU/root/blob/PoCSmartPLU/Rapport_technique_PLU_part2_180927.pdf), du 27/09,  le [fichier .csv](https://github.com/SmartPLU/root/blob/PoCSmartPLU/180913.zip) construit manuellement pour l’entraînement de l’algorithme et la [table](https://github.com/SmartPLU/root/blob/PoCSmartPLU/SmartPLU-data4Simplu.csv) livrée à l’IGN.
+
+## A faire :
+Une vidéo pédagogique pour expliquer de quoi nous parlons.
+## Pour en savoir plus : lire le [journal](https://github.com/SmartPLU/PoCSmartPLU/wiki/%23-Journal-du-projet-SmartPLU) du projet SmartPLU.
