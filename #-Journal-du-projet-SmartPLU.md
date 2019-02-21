@@ -105,3 +105,9 @@ Ainsi, il a été montré que, malgré le faible nombre de données en entrée, 
 Ce premier résultat de la preuve de concept est donc concluant. En confirmant l’intuition initiale, il ouvre la voie à l’extension à d’autres sujets (ne serait-ce que pour notre ministère : SUP, études d’impacts environnementales...). Le rapport propose des perspectives d’amélioration et de développement.
 
 Il est envisagé de proposer un article à la conférence [ICDAR 2019](http://icdar2019.org/).
+
+##Février 2019 : fin de la saison 01 et lancement de la saison 02
+La vidéo de fin de saison 01 est en ligne : https://youtu.be/sohYmbd0TiI
+Elle met l'accent de façon synthétique (3'03"!) sur deux des trois résultats susceptibles d'intéresser au-delà des murs de notre ministère : la création d'une fiche de constructibilité, d'une part, et la production d'estimation des plus grands volumes constructibles à fin d'études statistiques foncières. Le troisième résultat est la création d'une base nationale de données des PLU, interrogeable, à fin d'études d'impact et de connaissance des PLU. Cette base sera ouverte aux services déconcentrés de l'Etat.
+Ces trois sujets ont reçu l'intérêt des services et professionnels consultés, préalable à leur industrialisation.
+Le prochain billet traitera de la portabilité du projet, sujet sensible, et de la validation de ces productions, chantier en cours.
