@@ -115,3 +115,19 @@ Elle met l'accent de façon synthétique (3'03"!) sur deux des trois résultats 
 Ces trois sujets ont reçu l'intérêt des services et professionnels consultés, préalable à leur industrialisation.
 
 Le prochain billet traitera de la portabilité du projet, sujet sensible, et de la validation de ces productions, chantier en cours.
+
+## Portabilité de SmartPLU et pérennité des services avals
+La question de la portabilité du processus d'extraction des données des PLU devient notable lorsqu'on évoque la possibilité de créer des services en aval pérennes. En effet, le lien avec un prestataire privé est remis en question périodiquement à l'occasion de la fin du marché public. La question revient donc à la capacité du ministère à assurer la continuité du service dans le temps au-delà de l'actuel prestataire et de ses éventuels successeurs afin d'inspirer confiance aux réutilisateurs des productions issues de SmartPLU.
+
+La portabilité se décompose en plusieurs parties, données et logiciels : passage du pdf en texte et nettoyage du texte pour amalgamer les différentes graphies/versions d'une même locution (en jargon : stemming & lemmatisation) ; annotations des textes en fonction des objectifs d'extraction poursuivis.
+
+Phase I : passage du pdf en texte. La technologie et les logiciels appartiennent à Numen. Les résultats appartiennent au ministère.
+En fin de l'actuel marché et des suivants, sauf si elle était confiée à un établissement public, cette tâche sera confiée par appel d'offres. 
+
+Phase II : annotations par des humains pour créer la base d'apprentissage. La base résultante appartient au ministère. Elle intègre continûment les apports liés à la résolution de cas nouveaux et des cas litigieux. Accessible sous licence ouverte, elle sera à la disposition des futurs prestataires qui pourront ainsi l'intégrer dans leur propre méthode.
+
+Les logiciels de traitement par machine learning sont en open source. Leur mise en oeuvre requiert des compétences spécifiques en machine learning, a priori absentes du ministère mais disponibles via un marché public. 
+
+L'industrialisation s'opère par adjonction de probablement quelques milliers de lignes logicielles qui adaptent le logiciel source aux logiciels utilisés par le prestataire. Il y a en effet dépendance entre cette partie logicielle et différents modules de production en amont et en aval. Ce développement n'est donc pas portable et doit être recommencé à chaque changement de prestataire. Là encore, c'est une pratique assez courante dans le cadre de succession de marchés publics. 
+
+En conclusion, le processus apparaît portable, au moins de prestataire en prestataire par voie de marché public.
