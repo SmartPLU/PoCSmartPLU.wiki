@@ -1,7 +1,7 @@
 # Les résultats de SmartPLU Saison 1
 Quatre lots ont été convenus. Leurs livrables sont indiqués à leur suite.
 ## 1- la structuration du XML.
-Livrable : [fichiers] (https://upload.numenservices.fr/pydio_public/2123c6) XML et [fichiers] (https://github.com/SmartPLU/root/blob/PoCSmartPLU/Embeddings_ZONES_URBAINES.zip) .tsv (pour exploitation sous Tensorflow, par exemple)  du 16 mai qui ont servi de base à tous les autres points.
+Livrable : [fichiers](https://upload.numenservices.fr/pydio_public/2123c6) XML et [fichiers](https://github.com/SmartPLU/root/blob/PoCSmartPLU/Embeddings_ZONES_URBAINES.zip) .tsv (pour exploitation sous Tensorflow, par exemple)  du 16 mai qui ont servi de base à tous les autres points.
 ## 2- un environnement pour le thésaurus extrait des PLU.
 Livrable : le [thésaurus](https://github.com/SmartPLU/Ontologies/blob/master/extraction_all_zones.html) des 500 termes les plus utilisés et la visionneuse de NUMEN (en accès restreint sur un de leurs outils internes pour cette POC).
 ## 3- l’étude de similarité entre les PLU. 
