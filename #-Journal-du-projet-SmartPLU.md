@@ -100,7 +100,7 @@ Les premiers livrables sont réunis [ici](https://github.com/SmartPLU/PoCSmartPL
 Le second rapport décrit la méthode employée et estime la qualité du résultat par rapport à une méthode manuelle.
 Cette apport est parfois marginal mais peut atteindre aussi près de 20 % (passage de 71 % à 90%). Dans aucun des cas, il n'est inférieur.
 
-Ainsi, il a été montré que, malgré le faible nombre de données en entrée, des modèles par apprentissage automatiques pouvaient être entrainés et permettre d’obtenir des résultats supérieurs à des modèles manuels à base de règles.
+Ainsi, il a été montré que, malgré le faible nombre de données en entrée, des modèles par apprentissage automatique pouvaient être entrainés et permettre d’obtenir des résultats supérieurs à des modèles manuels à base de règles.
 
 Ce premier résultat de la preuve de concept est donc concluant. En confirmant l’intuition initiale, il ouvre la voie à l’extension à d’autres sujets (ne serait-ce que pour notre ministère : SUP, études d’impacts environnementales...). Le rapport propose des perspectives d’amélioration et de développement.
 
