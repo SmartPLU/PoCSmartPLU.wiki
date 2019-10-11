@@ -6,7 +6,7 @@ Les deux autres traitements étant à coût marginal, leur industrialisation a �
 ## Le contenu de l'industrialisation en 2019
 Il s'agit de traiter, pour les passer en XML, l'ensemble des PLU en stock sur le Géoportail de l'urbanisme d'ici l'automne puis de traiter chaque semaine les nouveaux dépôts au fil de l'eau.
 Une base de données nationale et interrogeable des PLU (que nous appelerons _BasedesPLU_ faute de mieux), liant notamment les scans des PLU - illustrations comprises - et le XML, donc les résultats des requêtes, sera accessible aux services de l’État intéressés.
-Environ 6000 PLU seront ainsi traités d'ici fin 2019 (1/3 des PLU français).
+Environ 5000 PLU seront ainsi traités d'ici fin 2019 (1/3 des PLU français).
 
 En même temps, deux flux de données seront produits, le premier permettant de produire les fiches de constructibilité et le second permettant d'alimenter SimPLU (voir la [vidéo](https://youtu.be/sohYmbd0TiI) pour ces deux sujets). Ces flux seront des données ouvertes, comme les xml source.
 
@@ -14,3 +14,12 @@ En même temps, deux flux de données seront produits, le premier permettant de 
 Il a été décidé de poursuivre les travaux d'exploration de l'apport du machine learning en urbanisme sur deux autres objets : les opérations d'aménagement et de programmation (OAP), nouveauté du code de l'urbanisme de 2015, et les servitudes d'utilités publiques en commençant par PM1 (risques naturels) et AC2 (sites protégés). 4410 OAP, 1345 SUP de type AC2 et 3091 SUP de type PM1 ont été extraites.
 
 A suivre!
+
+## Premiers résultats : une vue sur les OAP
+Première vidéo sur ce que nous pouvons dire des OAP traitées dans le cadre de la Saison 2 de la Preuve de concept SmartPLU. A partir du thésaurus des 500 termes les plus utilisés, quelles priorités semblent se dessiner et à quoi les tous premiers termes se raccrochent-ils?
+Si l'on écarte les termes génériques liés à la procédure elle-même, on trouve dans les dix premiers termes "espace" (158 814 contextes), "réservation" (134 355), voie (105 570), "logement" (95 156) puis "eau" (91 805), au 8ème rang.
+Ecartant ceux qui sont des déclinaisons d'un terme déjà vu, nous trouvons ensuite quelques termes remarquables trouvés dans une fourchette de 33 000 à 19 000 contextes : "haie" (28ème rang), "environnement" (40è), "déplacement" (46è), "proximité (48è), "façade" (54è), "mixité" (63è) et "patrimoine" (88è).
+
+L'analyse via Embedding projector fait apparaitre, pour les logements, des valeurs de dimensions (douzaine, vingtaine etc.) liés par exemple à des surfaces (SHON, hectares...). Pour l'eau, elle montre qu'il s'agit de la gestion de l'eau potable et des eaux usées.
+Nul doute que les urbanistes sauront approfondir ces résultats partiels.
+ 
