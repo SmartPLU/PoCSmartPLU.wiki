@@ -16,4 +16,4 @@ Cet élément n'était pas imaginé au départ mais s'est imposé de lui-même. 
 ## Reste à faire :
 La production par l'IGN des volumes constructibles sur quelques villes tests (merci à lui!);
 Une vidéo pédagogique pour expliquer de quoi nous parlons.
-## Pour en savoir plus : lire le [journal](https://github.com/SmartPLU/PoCSmartPLU/wiki/%23-Journal-du-projet-SmartPLU) du projet SmartPLU.
+## Pour en savoir plus : lire le [journal](https://github.com/SmartPLU/PoCSmartPLU/wiki/%23-Journal-du-projet-SmartPLU-2017-2018) du projet SmartPLU.
