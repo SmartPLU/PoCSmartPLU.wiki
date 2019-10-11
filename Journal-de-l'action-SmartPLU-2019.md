@@ -16,7 +16,7 @@ Il a été décidé de poursuivre les travaux d'exploration de l'apport du machi
 A suivre!
 
 ## Premiers résultats : une vue sur les OAP
-[Première vidéo](https://youtu.be/U_cBczRMdww) sur ce que nous pouvons dire des OAP traitées dans le cadre de la Saison 2 de la Preuve de concept SmartPLU. A partir du thésaurus des 500 termes les plus utilisés, quelles priorités semblent se dessiner et à quoi les tous premiers termes se raccrochent-ils?
+[Première vidéo](https://youtu.be/U_cBczRMdww) sur ce que nous pouvons dire des OAP traitées dans le cadre de la Saison 2 de la Preuve de concept SmartPLU. A partir du [thésaurus](https://github.com/SmartPLU/Ontologies/blob/master/oap-thesaurus.html) des 500 termes les plus utilisés, quelles priorités semblent se dessiner et à quoi les tous premiers termes se raccrochent-ils?
 Si l'on écarte les termes génériques liés à la procédure elle-même, on trouve dans les dix premiers termes "espace" (158 814 contextes), "réservation" (134 355), voie (105 570), "logement" (95 156) puis "eau" (91 805), au 8ème rang.
 Ecartant ceux qui sont des déclinaisons d'un terme déjà vu, nous trouvons ensuite quelques termes remarquables trouvés dans une fourchette de 33 000 à 19 000 contextes : "haie" (28ème rang), "environnement" (40è), "déplacement" (46è), "proximité (48è), "façade" (54è), "mixité" (63è) et "patrimoine" (88è).
 
