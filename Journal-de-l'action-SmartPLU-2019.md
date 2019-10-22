@@ -15,11 +15,18 @@ Il a été décidé de poursuivre les travaux d'exploration de l'apport du machi
 
 A suivre!
 
-## Premiers résultats : une vue sur les OAP
-[Première vidéo](https://youtu.be/U_cBczRMdww) sur ce que nous pouvons dire des OAP traitées dans le cadre de la Saison 2 de la Preuve de concept SmartPLU. A partir du [thésaurus](https://github.com/SmartPLU/Ontologies/blob/master/oap-thesaurus.html) des 500 termes les plus utilisés, quelles priorités semblent se dessiner et à quoi les tous premiers termes se raccrochent-ils?
+## Octobre 2019 : premiers résultats : une vue sur les OAP
+[Première vidéo](https://youtu.be/U_cBczRMdww) (5'15") sur ce que nous pouvons dire des OAP traitées dans le cadre de la Saison 2 de la Preuve de concept SmartPLU. A partir du [thésaurus](https://github.com/SmartPLU/Ontologies/blob/master/oap-thesaurus.html) des 500 termes les plus utilisés, quelles priorités semblent se dessiner et à quoi les tous premiers termes se raccrochent-ils?
 Si l'on écarte les termes génériques liés à la procédure elle-même, on trouve dans les dix premiers termes "espace" (158 814 contextes), "réservation" (134 355), voie (105 570), "logement" (95 156) puis "eau" (91 805), au 8ème rang.
 Ecartant ceux qui sont des déclinaisons d'un terme déjà vu, nous trouvons ensuite quelques termes remarquables trouvés dans une fourchette de 33 000 à 19 000 contextes : "haie" (28ème rang), "environnement" (40è), "déplacement" (46è), "proximité (48è), "façade" (54è), "mixité" (63è) et "patrimoine" (88è).
 
 L'analyse via Embedding projector fait apparaitre, pour les logements, des valeurs de dimensions (douzaine, vingtaine etc.) liés par exemple à des surfaces (SHON, hectares...). Pour l'eau, elle montre qu'il s'agit de la gestion de l'eau potable et des eaux usées.
 Nul doute que les urbanistes sauront approfondir ces résultats partiels.
+
+## première vue sur les servitudes d'utilité publique PM1 (Plans de prévention des risques naturels)
+Appliquant la même méthode à partir des 500 termes les plus utilisés dans les SUP PM1, j'ai produit la [vidéo publiée ici](https://youtu.be/c6c14VrdKcQ) (5'10").
+Les dix premiers termes comprennent "eau" et "inondation" (plus de 139 000 contextes), puis "zone" (plus proche du mot "bleu", ie. construction sous condition, que du mot "rouge", ie. interdiction, puis cote (traité comme "côte" par l'algorithme, si vous utilisez Embedding projector) et "bâtiment".
+On trouve ensuite une dizaine de termes administratifs, sans doute en raison du caractère contraignant d'une telle servitude. Puis apparaissent des termes qui semblent montrer les cibles prioritaires des autorités : "activité" (56 127 contextes, 14è rang), "équipement", "protection" et "produit" (manifestement : toxique et/ou polluant).
+Plus loin, nous trouvons "ouvrage" (40è rang), "mouvement" (de terrain, 68è), "implantation" (73è) et "matériau" (89è).
+Je me suis arrêté au 100è rang. Toutefois, une rapide analyse via Embedding projector montre un bras de termes  spécifiques au retrait-gonflement des argiles, deuxième risque naturel en France.
  
