@@ -32,4 +32,12 @@ Je me suis arrêté au 100è rang. Toutefois, une rapide analyse via Projector T
 
 ### Servitudes AC2 "relatives aux sites inscrits et classés"
 Je ne propose pas de vidéo : le [thésaurus des 500 termes les plus utilisés](https://github.com/SmartPLU/Ontologies/blob/master/ac2-thesaurus.html) pour les SUP AC2 est essentiellement normatif, quoiqu'il montre quelques curiosités (beaux-arts n'est cité que dans 496 contextes et se situe au 71 ème rang, architecture dans 61 contextes au 253ème rang...). Le terme "patrimoine" est au-delà du 500ème rang et fortement associé au terme "gestion". Nous sommes dans la procédure de gestion telle qu'elle apparaît dans un arrêté règlementaire.
+
+## Décembre 2019 : livrables de la PoC SmartPLU S02
+Les thésaurus étaient déjà publiés sur ce github, voir ci-dessus.
+Nous publions aujourd'hui d'autres résultats : 
+- les travaux ont confirmé que les PLU issus de la loi ALUR sont bien traitables selon le processus mis au point pour les PLU d'avant 2016. La fiche de constructibilité va donc être étendue à tous les PLU. Un prototype a été livré, il est en cours d'évaluation. 
+- les OAP et les PM1 vont pouvoir l'enrichir. Néanmoins, les servitudes sur le Géoportail de l'urbanisme étant le plus souvent des arrêtés (préfectoraux les plus souvent), ils sont pauvres en règles. Il faudra voir avec les gens du métier de l'urbanisme comment cela pourrait être exploité.
+- les fichiers .tsv de données produits par Tensorflow et exploitables via Projector Tenserflow (voir 13 ligne plus haut) pour les [OAP](https://github.com/SmartPLU/root/tree/PoCSmartPLU/oap-tensor), les [PM1](https://github.com/SmartPLU/root/tree/PoCSmartPLU/pm1-tensor) et les [AC2](https://github.com/SmartPLU/root/tree/PoCSmartPLU/ac2-tensor).
+- les fichiers .xml de la PoC vont être publiés.
  
